@@ -1,0 +1,36 @@
+# Git configuration for workspace container
+[core]
+    autocrlf = input
+    safecrlf = false
+    filemode = true
+
+[user]
+    name = Developer
+    email = developer@example.com
+
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    unstage = reset HEAD --
+    last = log -1 HEAD
+    visual = log --graph --oneline --all
+
+[color]
+    ui = true
+    branch = auto
+    diff = auto
+    status = auto
+
+[push]
+    default = simple
+
+[pull]
+    rebase = false
+
+[merge]
+    tool = vimdiff
+
+[diff]
+    tool = vimdiff
